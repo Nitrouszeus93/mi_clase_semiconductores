@@ -7,6 +7,7 @@ module tt_um_example (
     input wire [7:0] uio_in, // Pines bidireccionales (Entrada)
     output wire [7:0] uio_out, // Pines bidireccionales (Salida)
     output wire [7:0] uio_oe, // Pines bidireccionales (Habilitador de salida)
+    input wire   ena
     input wire   clk,   // Señal de reloj del sistema
     input wire   rst_n  // Reinicio global (Activo en bajo)
 );
