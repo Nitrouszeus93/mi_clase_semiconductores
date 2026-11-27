@@ -1,5 +1,6 @@
 
 `default_nettype none
+
 module tt_um_example (
     input wire [7:0] ui_in,  // Pines de entrada dedicados
     output wire [7:0] uo_out, // Pines de salida dedicados
